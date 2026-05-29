@@ -1,0 +1,34 @@
+# ---- Web framework ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+sse-starlette==2.2.1
+
+# ---- Orchestration (LangGraph + LangChain core) ----
+langgraph==0.2.62
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-openai==0.2.14
+langchain-anthropic==0.3.1
+langchain-google-genai==2.0.8
+langchain-ollama==0.2.2
+
+# ---- Vector DB ----
+qdrant-client==1.12.2
+
+# ---- Embeddings (local, free) ----
+fastembed==0.5.1
+
+# ---- Ingestion: transcript + metadata ----
+youtube-transcript-api>=1.2.4
+yt-dlp>=2026.3.17   # keep current; YouTube extraction breaks on old versions
+instaloader>=4.13   # Instagram-specific metadata (needs login/session)
+
+# ---- Transcription fallback (local Whisper, free) ----
+faster-whisper==1.1.1
+
+# ---- misc ----
+httpx==0.28.1
+tenacity==9.0.0
